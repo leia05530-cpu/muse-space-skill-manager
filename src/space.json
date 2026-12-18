@@ -1,0 +1,8 @@
+{
+  "description": "Skill卡片管理：一键复制调用语句、重复闲置冲突标记。",
+  "entry": "client/dist/index.html",
+  "name": "技能管理中心",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "skill-manager"
+}

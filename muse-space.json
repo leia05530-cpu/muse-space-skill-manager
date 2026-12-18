@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "技能管理中心",
+  "version": "1.0.0",
+  "category": "开发者",
+  "tags": [
+    "技能管理",
+    "提示词",
+    "效率工具"
+  ],
+  "summary": "技能卡一键复制调用，重复冲突闲置自动标记",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}

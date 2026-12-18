@@ -1,0 +1,82 @@
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #eef1f4;
+  --surface: #ffffff;
+  --surface-alt: #e3eaf0;
+  --text: #16324f;
+  --dim: #5d7183;
+  --border: #cfdae3;
+  --accent: #16324f;
+  --on-accent: #ffffff;
+  --copy: #0e7c61;
+  --on-copy: #ffffff;
+  --flag-conflict: #d64545;
+  --flag-conflict-bg: #fdecec;
+  --flag-duplicate: #b97a00;
+  --flag-duplicate-bg: #fdf3dd;
+  --flag-idle: #64798c;
+  --flag-idle-bg: #e8eef3;
+  --radius: 14px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface-alt);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1620;
+    --surface: #16242f;
+    --surface-alt: #1e303f;
+    --text: #e8eff5;
+    --dim: #9db0c0;
+    --border: #2b3f4f;
+    --accent: #7fb3d9;
+    --on-accent: #0d1620;
+    --copy: #1fa37f;
+    --on-copy: #ffffff;
+    --flag-conflict: #ff8a8a;
+    --flag-conflict-bg: #3d1f22;
+    --flag-duplicate: #f0bc55;
+    --flag-duplicate-bg: #3a2f16;
+    --flag-idle: #a9bccc;
+    --flag-idle-bg: #223140;
+  }
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+  body {
+    font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
+  }
+}
+
+.font-display {
+  font-family: "Songti SC", "Noto Serif SC", "SimSun", serif;
+}
+.font-invoke {
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
